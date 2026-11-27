@@ -1,104 +1,29 @@
-<h1 align="left">:wave: Hello! I'm Abdur Rehman Khalid</h1>
-<h3 align="left">Full-Stack Developer passionate about building scalable cloud solutions</h3>
-<p align="left">
-      <a href="https://github.com/AbdurRKhalid">
-            <img src="https://komarev.com/ghpvc/?username=AbdurRKhalid" alt="page views" />
-      </a>
-        <a href="https://github.com/AbdurRKhalid?tab=followers">
-            <img alt="GitHub followers" src="https://img.shields.io/github/followers/AbdurRKhalid?color=green&logo=github">
-        </a>
+<p align="center">
+  <img src="assets/vista/welcome-center.svg" width="100%" alt="Welcome Center — Abdur Rehman Khalid, Full-Stack Developer passionate about building scalable cloud solutions. Currently working at Allex.ai, learning Software Architecture and System Design, likes to talk about TypeScript, React, Kubernetes, Node.js and Databases." />
 </p>
 
-- :office: &nbsp;I'm currently working at **[Allex.ai](https://allex.ai)**
-- :seedling: &nbsp;I'm currently learning **Software Architecture and System Design**
-- :speech_balloon: &nbsp;I like to talk about **TypeScript**, **React**, **Kubernetes**, **Node.Js** and **Databases**
-- :mailbox: &nbsp;Ask me anything on my **[Email](mailto:abdur.r.khalid@gmail.com)**
-- :computer: &nbsp;Connect with me on **[LinkedIn](https://www.linkedin.com/in/abdur-r-khalid/)**
+<p align="center">
+  <a href="mailto:abdur.r.khalid@gmail.com"><img src="assets/vista/btn-email.svg" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/abdur-r-khalid/"><img src="assets/vista/btn-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://allex.ai"><img src="assets/vista/btn-allex.svg" alt="Allex.ai" /></a>
+  <a href="https://github.com/AbdurRKhalid"><img src="assets/vista/btn-github.svg" alt="GitHub" /></a>
+</p>
 
-<h1 align="left">Programming Languages</h1>
-<table>
-    <tr>
-        <td align="center" width="96">
-            <a>
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" width="48" height="48"/>
-            </a>
-            <br>Java&nbsp;
-        </td>
-        <td align="center" width="96">
-            <a>
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48"/>
-            </a>
-            <br>JavaScript&nbsp;
-        </td>
-        <td align="center" width="96">
-            <a>
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" height="48"/>
-            </a>
-            <br>TypeScript&nbsp;
-        </td>
-        <td align="center" width="96">
-            <a>
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="48" height="48"/>
-            </a>
-            <br>C Programming&nbsp;
-        </td>
-        <td align="center" width="96">
-            <a>
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" width="48" height="48"/>
-            </a>
-            <br>Python&nbsp;
-        </td>
-    </tr>
-</table>
-<h1 align="left">Frameworks</h1>
-<table>
-    <tr>
-        <td align="center" width="96">
-            <a>
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-plain.svg" width="48" height="48"/>
-            </a>
-            <br>Angular&nbsp;
-        </td>
-        <td align="center" width="96">
-            <a>
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original-wordmark.svg" width="48" height="48"/>
-            </a>
-            <br>Spring Boot&nbsp;
-        </td>
-        <td align="center" width="96">
-            <a>
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="48" height="48"/>
-            </a>
-            <br>Node.JS&nbsp;
-        </td>
-        <td align="center" width="96">
-            <a>
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" width="48" height="48"/>
-            </a>
-            <br>React&nbsp;
-        </td>
-    </tr>
-</table>
-<h1 align="left">Databases</h1>
-<table>
-    <tr>
-        <td align="center" width="96">
-            <a>
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" width="48" height="48"/>
-            </a>
-            <br>MySQL&nbsp;
-        </td>
-        <td align="center" width="96">
-            <a>
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original-wordmark.svg" width="48" height="48"/>
-            </a>
-            <br>PostGreSQL&nbsp;
-        </td>
-        <td align="center" width="96">
-            <a>
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" width="48" height="48"/>
-            </a>
-            <br>MongoDB&nbsp;
-        </td>
-    </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/AbdurRKhalid"><img src="https://komarev.com/ghpvc/?username=AbdurRKhalid&label=Profile%20views&color=1e72c8&style=flat-square" alt="Profile views" /></a>
+  <a href="https://github.com/AbdurRKhalid?tab=followers"><img src="https://img.shields.io/github/followers/AbdurRKhalid?label=Followers&color=1e72c8&labelColor=2b4a6b&logo=github&style=flat-square" alt="GitHub followers" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/vista/skills-explorer.svg" width="100%" alt="Skills — Programming Languages: Java, JavaScript, TypeScript, C, Python. Frameworks: Angular, Spring Boot, Node.js, React. Databases: MySQL, PostgreSQL, MongoDB." />
+</p>
+
+<p align="center">
+  <a href="https://github.com/AbdurRKhalid?tab=overview">
+    <img src="assets/vista/contributions.svg" width="100%" alt="GitHub contribution calendar for the last year" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="assets/vista/taskbar.svg" width="100%" alt="" />
+</p>
